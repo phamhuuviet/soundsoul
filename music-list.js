@@ -1,18 +1,40 @@
-// Để thêm bài nhạc mình sẽ them vào list sau
-
-//   {
-//     name: "Tên bài nhạc",
-//     artist: "Nghệ sĩ",
-//     img: "Tên ảnh định dạng .jpg trong project",
-//     src: "Link đường dẫn file nhạc đinh dạng .mp3"
-//   }
 
 let allMusic = [
+  {
+    name: "CHƠI #1",
+    artist: "JXSTZEN",
+    img: "choi1",
+    src: "choi1"
+  },
+  {
+    name: "CHƠI #2",
+    artist: "JXSTZEN",
+    img: "choi2",
+    src: "choi2"
+  },
+  {
+    name: "CHƠI #3",
+    artist: "JXSTZEN",
+    img: "choi3",
+    src: "choi3"
+  },
   {
     name: "The Best Of Bruno Mars",
     artist: "Bruno Mars",
     img: "bruno",
     src: "bruno"
+  },
+  {
+    name: "Nhạc Mr.Siro buồn xé lồn",
+    artist: "Mr.Siro",
+    img: "siro",
+    src: "siro"
+  },
+  {
+    name: "Nhạc Mr.Siro buồn xé lồn 2",
+    artist: "Mr.Siro",
+    img: "siro2",
+    src: "siro2"
   },
   {
     name: "Lofi Chill 1",
@@ -121,5 +143,5 @@ let allMusic = [
     artist: "Chillies",
     img: "chillies",
     src: "chillies"
-  },
+  }
 ];
