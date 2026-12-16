@@ -25,12 +25,6 @@ let allMusic = [
     src: "wn"
   },
   {
-    name: "Lofi già Nam còn phải khóc",
-    artist: "Sòu",
-    img: "lofi5",
-    src: "lofi5"
-  },
-  {
     name: "Lofi già Nam còn phải khóc 2",
     artist: "Sòu",
     img: "lofi6",
@@ -114,36 +108,11 @@ let allMusic = [
     img: "mua-2",
     src: "mua-2"
   },
-
-  {
-    name: "PLAYLIST TAYNGUYENSOUND HIT TRACKS",
-    artist: "TAYNGUYENSOUND ",
-    img: "taynguyensound",
-    src: "taynguyensound"
-  },
-  {
-    name: "Bạn Có Tài Mà Collection #1",
-    artist: "Bạn Có Tài Mà ",
-    img: "bancotaima-1",
-    src: "bancotaima-1"
-  },
-  {
-    name: "Bạn Có Tài Mà Collection #2",
-    artist: "Bạn Có Tài Mà ",
-    img: "bancotaima-2",
-    src: "bancotaima-2"
-  },
   {
     name: "Đây đơn giản là Playlist của Vũ.",
     artist: "Vũ",
     img: "vu",
     src: "vu"
-  },
-  {
-    name: "Những Ca Khúc Hay Nhất Của Andiez, Jaykii,..",
-    artist: "Andiez, Jaykii,...",
-    img: "andiez",
-    src: "andiez"
   },
   {
     name: "Những Ca Khúc Hay Nhất Của JUSTATEE",
