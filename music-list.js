@@ -19,6 +19,30 @@ let allMusic = [
     src: "choi3"
   },
   {
+    name: "W/n - ‘3107’ full album| ft. ( 267, Nâu ,Dươngg )",
+    artist: "W/n",
+    img: "wn",
+    src: "wn"
+  },
+  {
+    name: "Lofi già Nam còn phải khóc",
+    artist: "Sòu",
+    img: "lofi5",
+    src: "lofi5"
+  },
+  {
+    name: "Lofi già Nam còn phải khóc 2",
+    artist: "Sòu",
+    img: "lofi6",
+    src: "lofi6"
+  },
+  {
+    name: "Tâyngaosuyên",
+    artist: "Tâyngaosuyên",
+    img: "taynguyensound2",
+    src: "taynguyensound2"
+  },
+  {
     name: "Ballad ngủ tê dái",
     artist: "ngỏn ngu",
     img: "ballad",
@@ -35,12 +59,6 @@ let allMusic = [
     artist: "ngỏn ngu",
     img: "ballad3",
     src: "ballad3"
-  },
-  {
-    name: "The Best Of Bruno Mars",
-    artist: "Bruno Mars",
-    img: "bruno",
-    src: "bruno"
   },
   {
     name: "Nhạc Mr.Siro buồn xé lồn",
@@ -77,12 +95,6 @@ let allMusic = [
     artist: "Hạ Sang",
     img: "lofi-4",
     src: "lofi-4"
-  },
-  {
-    name: "Playlist Lofi Tết ",
-    artist: "Hạ Sang",
-    img: "tet",
-    src: "tet"
   },
   {
     name: "Playlist CM1X - 1 ",
