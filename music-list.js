@@ -19,6 +19,24 @@ let allMusic = [
     src: "choi3"
   },
   {
+    name: "Ballad ngủ tê dái",
+    artist: "ngỏn ngu",
+    img: "ballad",
+    src: "ballad"
+  },
+  {
+    name: "Ballad ngủ tê dái 2",
+    artist: "ngỏn ngu",
+    img: "ballad2",
+    src: "ballad2"
+  },
+  {
+    name: "Ballad ngủ tê dái 3",
+    artist: "ngỏn ngu",
+    img: "ballad3",
+    src: "ballad3"
+  },
+  {
     name: "The Best Of Bruno Mars",
     artist: "Bruno Mars",
     img: "bruno",
@@ -84,18 +102,7 @@ let allMusic = [
     img: "mua-2",
     src: "mua-2"
   },
-  {
-    name: "Playist Dewie",
-    artist: "Dewie",
-    img: "dewie",
-    src: "dewie"
-  },
-  {
-    name: "Playist Dewie 2",
-    artist: "Dewie",
-    img: "dewie-2",
-    src: "dewie-2"
-  },
+
   {
     name: "PLAYLIST TAYNGUYENSOUND HIT TRACKS",
     artist: "TAYNGUYENSOUND ",
@@ -133,15 +140,9 @@ let allMusic = [
     src: "justatee"
   },
   {
-    name: "Những Ca Khúc Hay Nhất Của RHYMASTIC",
-    artist: "Rhymastic",
-    img: "rhymastic",
-    src: "rhymastic"
-  },
-  {
     name: "Playlist của Chillies",
     artist: "Chillies",
     img: "chillies",
     src: "chillies"
-  }
+  },
 ];
